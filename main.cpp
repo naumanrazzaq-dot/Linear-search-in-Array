@@ -1,0 +1,27 @@
+#include <iostream>
+
+using namespace std;
+// Linear search Function
+int linearSearch(int arr[], int size, int target){
+    for(int i=0; i<size; i++){
+        if(arr[i]==target){
+            return i; // found
+        }
+    }
+return -1; // not found
+}
+int main()
+{
+    // Linear Search Program by using Function with target value
+    int arr[] = {4,2,7,8,1,2,5};
+    int size = 7;
+    int target = 5;
+
+    cout<< linearSearch(arr,size,target)<<endl;
+
+    target = target + 45;
+
+    cout<< linearSearch(arr,size,target);
+
+    return 0;
+}
